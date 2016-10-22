@@ -18,4 +18,4 @@ Visual Studio:
 4. Close tabs to the right
 5. (find - reset file extentions, not found)
 
-Git, SourceTree, K3Diff
+* Git, SourceTree, K3Diff
