@@ -1,19 +1,17 @@
 Chrome:
 
-1. Postman
-
+* Postman
 https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop
 
-2. ARC
-
+* ARC
 https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo
 
-3. AngularJS Graph
-
+* AngularJS Graph
 https://chrome.google.com/webstore/detail/angularjs-graph/gghbihjmlhobaiedlbhcaellinkmlogj
 
 
 Visual Studio:
+
 1. Smart Debugger
 2. Typescript
 3. Web Essentials
