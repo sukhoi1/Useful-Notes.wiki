@@ -1,0 +1,8 @@
+# Search file by name
+Sources button
+
+# Is it possible to open *.ts file from VS to Chrome?
+(no plugin, check WebStorm)
+
+# Add watch hotkey
+do not usually use it
