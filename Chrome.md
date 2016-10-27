@@ -6,3 +6,6 @@ Sources button
 
 # Add watch hotkey
 do not usually use it
+
+# Debugging
+* Call stack
