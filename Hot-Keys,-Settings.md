@@ -1,9 +1,14 @@
 # Visual Studio:
 ctrl + G  - go to line;
 
+# R#
+Ctrl + N
+Ctrl + [click on method]
 
-* Disable Skype Updates
-
+* Git blame vs. VS Annotate
+* Disable Skype Updates %temp%
+* Chrome pin tab
 
 # Windows
 Shift + Right Mouse Click (open cmd in current folder)
+Shift + <- - back;
