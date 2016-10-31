@@ -11,4 +11,5 @@ Ctrl + [click on method]
 
 # Windows
 Shift + Right Mouse Click (open cmd in current folder)
+
 Shift + <- - back;
