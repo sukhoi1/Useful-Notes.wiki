@@ -1,7 +1,7 @@
 # Visual Studio:
 ctrl + G  - go to line;
 
-# R#
+# R Sharp
 Ctrl + N
 Ctrl + [click on method]
 
