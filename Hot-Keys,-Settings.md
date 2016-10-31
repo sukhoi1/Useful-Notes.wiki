@@ -13,3 +13,7 @@ Ctrl + [click on method]
 Shift + Right Mouse Click (open cmd in current folder)
 
 Shift + <- - back;
+
+#Chrome
+
+Ctrl + Shift + A - add watch;
