@@ -17,3 +17,5 @@ Shift + <- - back;
 #Chrome
 
 Ctrl + Shift + A - add watch;
+
+Search file by name;
