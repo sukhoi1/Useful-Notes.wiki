@@ -1,14 +1,13 @@
-# How do I push amended commit to the remote git repo?
+## How do I push amended commit to the remote git repo?
 git push -f origin master
-
 http://stackoverflow.com/questions/253055/how-do-i-push-amended-commit-to-the-remote-git-repo
 
-# Move last commit to another branch
+## Move last commit to another branch
 
 git reset --soft head~1
 [stash][switch to the right branch]
 
-# Changing git commit message after push
+## Changing git commit message after push
 local: git commit --amend -m "New commit message"
 
 remote: git push --force origin <BRANCH-NAME>
