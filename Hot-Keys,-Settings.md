@@ -1,5 +1,6 @@
 # Visual Studio:
 ctrl + G  - go to line;
+ctrl + W  - close active tab: https://gist.github.com/jpoehls/2030795;
 
 # R Sharp
 Ctrl + N
