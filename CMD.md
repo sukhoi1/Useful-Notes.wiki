@@ -1,3 +1,3 @@
-# Rename folder into .gitattributes
+# Rename file into .gitattributes
 
 rename 1.gitignore .gitattributes
