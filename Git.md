@@ -5,8 +5,9 @@ http://stackoverflow.com/questions/253055/how-do-i-push-amended-commit-to-the-re
 
 ## Move last commit to another branch
 
-git reset --soft head~1
-[stash][switch to the right branch]
+* git reset --soft head~1
+* [stash]
+* [switch to the right branch]
 
 ## Changing git commit message after push
 local: git commit --amend -m "New commit message"
