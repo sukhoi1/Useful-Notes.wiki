@@ -3,3 +3,4 @@ http://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-
 
 ## How can I have Github on my own server?
 http://stackoverflow.com/questions/8390828/how-can-i-have-github-on-my-own-server
+http://gitlabhq.com/
