@@ -1,5 +1,6 @@
 ## How do I push amended commit to the remote git repo?
 git push -f origin master
+
 http://stackoverflow.com/questions/253055/how-do-i-push-amended-commit-to-the-remote-git-repo
 
 ## Move last commit to another branch
