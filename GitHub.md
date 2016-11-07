@@ -1,5 +1,5 @@
 ## Cloning a new remote  Git reppository
-git remote add origin https://github.com/sukhoi1/.NET-MVC-CachingData.git
+git remote add origin https://github.com/sukhoi1/[repositoryName].git
 
 git push -u origin master
 
