@@ -1,4 +1,6 @@
 ## Cloning a new remote  Git reppository
+git remote add origin https://github.com/sukhoi1/.NET-MVC-CachingData.git
+git push -u origin master
 
 ## How to see an html page on github as a normal rendered html page to see preview in browser, without downloading?
 http://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview
