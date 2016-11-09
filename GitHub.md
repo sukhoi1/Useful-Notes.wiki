@@ -14,4 +14,5 @@ http://gitlabhq.com/
 # Cloning an initial MVC lab-project:
 * solution name, solution folder name;
 * .gitignore;
-* csproj.
+* csproj;
+* if the project is not loaded in solution (remove and add an existing project);
