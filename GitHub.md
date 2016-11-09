@@ -11,7 +11,7 @@ http://stackoverflow.com/questions/8390828/how-can-i-have-github-on-my-own-serve
 http://gitlabhq.com/
 
 
-# Cloning an initial project:
+# Cloning an initial MVC lab-project:
 * solution name, solution folder name;
 * .gitignore;
 * csproj.
