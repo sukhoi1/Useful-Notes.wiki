@@ -16,3 +16,4 @@ http://gitlabhq.com/
 * .gitignore;
 * csproj;
 * if the project is not loaded in solution (remove and add an existing project);
+* Global.asax;
