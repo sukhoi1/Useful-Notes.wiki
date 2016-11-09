@@ -21,3 +21,5 @@ http://gitlabhq.com/
 
 # Creating an initial MVC lab-project:
 * empty MVC project;
+* copy HomeController;
+* copy Shared folder;
