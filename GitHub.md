@@ -25,3 +25,4 @@ http://gitlabhq.com/
 * copy HomeController;
 * copy Shared folder;
 * update the app title in _Layout page;
+* PM> Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform (http://stackoverflow.com/a/31548221) if c# 6 is not supported;
