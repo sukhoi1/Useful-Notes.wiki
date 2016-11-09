@@ -18,8 +18,10 @@ http://gitlabhq.com/
 * if the project is not loaded in solution (remove and add an existing project);
 * Global.asax;
 * Project search (replace all old names into new, namespace change);
+* ... ?
 
 # Creating an initial MVC lab-project:
 * empty MVC project;
 * copy HomeController;
 * copy Shared folder;
+* update the app title in _Layout page;
