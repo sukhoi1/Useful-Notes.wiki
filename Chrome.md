@@ -11,3 +11,4 @@ do not usually use it
 * Call stack
 
 ### Disable cache button in chrome
+Network > Headers
