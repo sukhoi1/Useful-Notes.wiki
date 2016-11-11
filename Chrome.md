@@ -11,5 +11,5 @@ do not usually use it
 * Call stack
 
 ### Disable cache button in chrome
-Network > Headers;
-Network > Always refresh from server (in IE);
+* Network > Headers;
+* Network > Always refresh from server (in IE);
