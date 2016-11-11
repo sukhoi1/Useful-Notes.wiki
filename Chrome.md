@@ -1,11 +1,13 @@
-# Search file by name
+### Search file by name
 Sources button
 
-# Is it possible to open *.ts file from VS to Chrome?
+### Is it possible to open *.ts file from VS to Chrome?
 (no plugin, check WebStorm)
 
-# Add watch hotkey
+### Add watch hotkey
 do not usually use it
 
-# Debugging
+### Debugging
 * Call stack
+
+### Disable cache button in chrome
