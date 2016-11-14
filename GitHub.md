@@ -24,6 +24,6 @@ http://gitlabhq.com/
 * empty MVC project;
 * copy HomeController, Views/Shared folder, Content folder;
 * update the app title in _Layout page;
-* PM> Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform (http://stackoverflow.com/a/31548221) if c# 6 is not supported;
 * remove default scripts folder, otherwise GitHub will treat the project's language as JavaScript, not as C#;
-* comment _Layout.cshtml scripts.
+* comment _Layout.cshtml scripts;
+* PM> Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform (http://stackoverflow.com/a/31548221) if c# 6 is not supported.
