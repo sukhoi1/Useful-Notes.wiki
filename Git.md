@@ -18,6 +18,6 @@ remote: git push --force origin <BRANCH-NAME>
 
 > Use :x or :wq
 
-## First commit editing
+## First commit modification
 
 > git rebase -i --root
