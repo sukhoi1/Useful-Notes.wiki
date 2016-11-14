@@ -22,7 +22,7 @@ http://gitlabhq.com/
 
 # Creating an initial MVC lab-project:
 * empty MVC project;
-* copy HomeController, Shared folder, Content folder;
+* copy HomeController, Views/Shared folder, Content folder;
 * update the app title in _Layout page;
 * PM> Install-Package Microsoft.CodeDom.Providers.DotNetCompilerPlatform (http://stackoverflow.com/a/31548221) if c# 6 is not supported;
 * remove default scripts folder, otherwise GitHub will treat the project's language as JavaScript, not as C#;
