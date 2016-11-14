@@ -14,6 +14,6 @@ local: git commit --amend -m "New commit message"
 
 remote: git push --force origin <BRANCH-NAME>
 
-## Rebase submit key cobination
+## Rebase key combination to submit
 
 > Use :x or :wq
