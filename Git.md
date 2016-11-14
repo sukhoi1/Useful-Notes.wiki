@@ -13,3 +13,7 @@ http://stackoverflow.com/questions/253055/how-do-i-push-amended-commit-to-the-re
 local: git commit --amend -m "New commit message"
 
 remote: git push --force origin <BRANCH-NAME>
+
+## Rebase submit
+
+> Use :x or > :wq
