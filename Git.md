@@ -17,3 +17,7 @@ remote: git push --force origin <BRANCH-NAME>
 ## Rebase key combination to submit
 
 > Use :x or :wq
+
+## First commit editing
+
+> git rebase -i --root
