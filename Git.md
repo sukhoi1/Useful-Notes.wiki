@@ -21,3 +21,6 @@ remote: git push --force origin <BRANCH-NAME>
 ## First commit modification
 
 > git rebase -i --root
+
+## Should I add the Visual Studio 2015 .vs folder to source control?
+No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2015-vs-folder-to-source-control
