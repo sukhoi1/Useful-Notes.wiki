@@ -24,3 +24,7 @@ remote: git push --force origin <BRANCH-NAME>
 
 ## Should I add the Visual Studio 2015 .vs folder to source control?
 No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2015-vs-folder-to-source-control
+
+## Log 3 latest commits
+
+> git log -3
