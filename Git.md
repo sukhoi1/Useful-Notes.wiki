@@ -28,3 +28,7 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 ## Log 3 latest commits
 
 > git log -3
+
+## Rebase 3 latest commits
+
+> git rebase -i head~3
