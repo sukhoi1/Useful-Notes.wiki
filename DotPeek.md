@@ -1,0 +1,3 @@
+### Configure DotPeek to decompile code on Ctrl + mouse click
+
+...
