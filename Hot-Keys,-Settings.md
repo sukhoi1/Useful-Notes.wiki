@@ -3,6 +3,8 @@ ctrl + G  - go to line;
 
 ctrl + W  - close active tab: https://gist.github.com/jpoehls/2030795;
 
+shift + alt + C - create a new file;
+
 # R Sharp
 Ctrl + N
 Ctrl + [click on method]
