@@ -19,7 +19,8 @@ http://gitlabhq.com/
 * Update all old project-name occurences to the new project-name;
 * Add the project again to the solution.
 
-*Related:* How do I rename a Project Folder from within Visual Studio? http://stackoverflow.com/questions/211241/how-do-i-rename-a-project-folder-from-within-visual-studio
+*Related:* How do I rename a Project Folder from within Visual Studio? 
+What makes the task more complicated is that there many project-name names in other files (which is an architecture issue of VS). http://stackoverflow.com/questions/211241/how-do-i-rename-a-project-folder-from-within-visual-studio
 
 ## Creating an initial MVC lab-project:
 * empty MVC project;
