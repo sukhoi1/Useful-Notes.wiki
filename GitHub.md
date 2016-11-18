@@ -11,14 +11,13 @@ http://stackoverflow.com/questions/8390828/how-can-i-have-github-on-my-own-serve
 http://gitlabhq.com/
 
 
-# Cloning an initial MVC lab-project:
-* solution name, solution folder name;
-* .gitignore;
-* csproj;
-* if the project is not loaded in solution (remove and add an existing project);
-* Global.asax;
-* Project search (replace all old names into new, namespace change);
-* ... ?
+# Cloning an existing MVC lab-project with renaming Project-Folder (**important:** project name is supposed to be unique):
+* Update solution name, solution folder name;
+* Remove the project from solution in Visual Studio (without removing files);
+* Open the folder in _Total Commander_ use "Find text" options to find all occurences (such as .gitignore, csproj, etc., but ignore user extension, obj/bin folder files);
+* Open the files as tabs in _Notepad++_;
+* Update all old project-name occurences to the new project-name;
+* Add the project again to the solution.
 
 # Creating an initial MVC lab-project:
 * empty MVC project;
