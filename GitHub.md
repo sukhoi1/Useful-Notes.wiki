@@ -1,4 +1,4 @@
-## Cloning a new remote  Git reppository
+## Cloning a new remote  Git repository
 git remote add origin https://github.com/sukhoi1/[repositoryName].git
 
 git push -u origin master
