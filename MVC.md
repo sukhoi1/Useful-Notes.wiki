@@ -2,7 +2,7 @@
 
 * ViewData/ViewBag;
 * TempData;
-* Tuple, bBut there is parameter count limitation for Tuple not more than 5;
+* Tuple (but there is parameter count limitation for Tuple not more than 5);
 * ViewModel;
 * State (?);
 
