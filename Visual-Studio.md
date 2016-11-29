@@ -1,7 +1,7 @@
 ## Debugging
 * F5 - start debugging;
 * F10 - step over;
-* ? - step out;
+* Shift + F11 - Step out;
 
 ### Pin vs. Watch
 
