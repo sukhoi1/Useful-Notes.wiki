@@ -3,7 +3,7 @@
 * MVC: MapRoute;
 * Web.API: MapPageRoute;
 
-### Action method param quontity:
+### Action method param quontity: (check?)
 * MVC: Multiple is possible;
 * Web.API: Zero-to-one;
 
