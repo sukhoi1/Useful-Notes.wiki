@@ -1,3 +1,6 @@
+## How to auto select file in Solution Explorer from its open tab?
+"Track Active Item in Solution Explorer" (Tools->Options->Projects and Solutions->General) which will always select the active tab item in the solution explorer.
+
 ## Debugging
 * F5 - start debugging;
 * F10 - step over;
