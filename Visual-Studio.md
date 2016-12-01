@@ -1,10 +1,10 @@
-## How to auto select file in Solution Explorer from its open tab?
+### How to auto select file in Solution Explorer from its open tab?
 "Track Active Item in Solution Explorer" (Tools->Options->Projects and Solutions->General) which will always select the active tab item in the solution explorer.
 
-## Edit and Continue
+### Edit and Continue
 https://joshvarty.wordpress.com/2016/04/18/edit-and-continue-part-1-introduction/
 
-## [Extension] Close tabs to the right Visual Studio extension
+### [Extension] Close tabs to the right Visual Studio extension
 https://marketplace.visualstudio.com/items?itemName=billpratt.CloseTabsToRight
 
 ***
