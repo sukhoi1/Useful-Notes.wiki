@@ -4,7 +4,7 @@
 ## Edit and Continue
 https://joshvarty.wordpress.com/2016/04/18/edit-and-continue-part-1-introduction/
 
-## Close tabs to the right Visual Studio extension
+## [Extension] Close tabs to the right Visual Studio extension
 https://marketplace.visualstudio.com/items?itemName=billpratt.CloseTabsToRight
 
 ***
@@ -21,4 +21,5 @@ https://marketplace.visualstudio.com/items?itemName=billpratt.CloseTabsToRight
 * Breakpoints, conditional breakpoints;
 * Exception settings;
 
-
+### [Extension] Smart Debugger
+Attaches to the predefined process for debugging.
