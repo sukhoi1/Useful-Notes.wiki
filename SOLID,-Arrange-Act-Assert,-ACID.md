@@ -24,5 +24,7 @@ Test driven development.
 * Isolation
 * Durability
 
+![](https://www.google.by/imgres?imgurl=https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg&imgrefurl=https://www.linkedin.com/pulse/rdbms-follows-acid-property-nosql-databases-base-does&h=400&w=698&tbnid=IXb6hhtN5TEkjM:&vet=1&tbnh=86&tbnw=151&docid=3eEENiHeyjgzMM&itg=1&usg=__uUpHjekjWvIk1y13qLraiXF4ARg=&sa=X&ved=0ahUKEwiFwtff-9LQAhXEOSwKHRyEA6cQ_B0IiAEwEw)
+
 ## Informal, casual
 ### DRY, KISS
