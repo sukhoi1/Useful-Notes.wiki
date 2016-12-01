@@ -1,4 +1,4 @@
-## Formal
+## Constructive
 ## SOLID
 *
 *
@@ -17,6 +17,9 @@ http://web.archive.org/web/20151128004108/http://www.objectmentor.com/resources/
 
 ## Arrange-Act-Assert (AAA)
 Test driven development.
+
+## ACID
+Db
 
 ## Informal, casual
 ### DRY, KISS
