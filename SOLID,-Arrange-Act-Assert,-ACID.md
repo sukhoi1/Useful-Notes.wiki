@@ -19,7 +19,10 @@ http://web.archive.org/web/20151128004108/http://www.objectmentor.com/resources/
 Test driven development.
 
 ## ACID
-Db
+* Atimicity
+* Consistency
+* Isolation
+* Durability
 
 ## Informal, casual
 ### DRY, KISS
