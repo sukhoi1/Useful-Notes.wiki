@@ -2,7 +2,7 @@
 
 ## OOP
 * Abstraction
-* Incapulation
+* Encapulation
 * Inheritance
 * Polymorphyzm
 
