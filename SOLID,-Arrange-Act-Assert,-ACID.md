@@ -1,4 +1,11 @@
 ## Constructive
+
+## OOP
+* Abstraction
+* Incapulation
+* Inheritance
+* Polymorphyzm
+
 ## SOLID
 *
 *
