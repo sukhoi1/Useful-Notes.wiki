@@ -19,7 +19,7 @@
 http://stackoverflow.com/questions/6550700/inversion-of-control-vs-dependency-injection
 * Service Locator: What's the difference between the Dependency Injection and Service Locator patterns?
 http://stackoverflow.com/questions/1557781/whats-the-difference-between-the-dependency-injection-and-service-locator-patte
-
+* DI is more preferable over Service Locator;
 
 [-]
 http://stackoverflow.com/questions/56860/what-is-the-liskov-substitution-principle
