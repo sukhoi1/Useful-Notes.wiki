@@ -18,6 +18,10 @@
 * DI Frameworks and IoC Containers are synonyms;
 http://stackoverflow.com/questions/6550700/inversion-of-control-vs-dependency-injection
 
+What's the difference between the Dependency Injection and Service Locator patterns?
+http://stackoverflow.com/questions/1557781/whats-the-difference-between-the-dependency-injection-and-service-locator-patte
+
+
 [-]
 http://stackoverflow.com/questions/56860/what-is-the-liskov-substitution-principle
 http://web.archive.org/web/20151128004108/http://www.objectmentor.com/resources/articles/lsp.pdf
