@@ -8,8 +8,6 @@
 * "Sessionless" controller => [SessionState(SessionStateBehaviour.Disabled)];
 * AsyncController;
 
-
-
 ## Using Tuple vs. Strong typization in views
 * Tuple (but there is parameter count limitation for Tuple not more than 5);
 * ViewModel;
@@ -24,5 +22,6 @@ http://stackoverflow.com/questions/12676924/what-is-the-right-time-for-viewdata-
 http://www.c-sharpcorner.com/blogs/difference-between-viewdata-viewbag-and-tempdata1
 
 ### MVC pipeline
-Understanding of the bright-color elements is enough.
+* A Controller is created for every request by DefaultControllerFactory (create an empty constructor for a controller and put a break point in the constructor. It got hit every time there was a new request).
+* Understanding of the bright-color elements is enough.
 ![](https://s-media-cache-ak0.pinimg.com/originals/d9/ab/a8/d9aba804c78525eee0fd0a86be3d20b1.jpg)
