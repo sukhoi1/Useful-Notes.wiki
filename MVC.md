@@ -1,5 +1,5 @@
 ## MVC Classes
-* RequestContext (IController { void Execute(RequestContext requestContext); })
+* RequestContext => IController { void Execute(RequestContext requestContext); }
 
 ## Controllers
 * SyncController
