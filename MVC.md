@@ -13,7 +13,7 @@
 * Tuple (but there is parameter count limitation for Tuple not more than 5);
 * ViewModel;
 
-## Temporary Data
+## Temporary Data Properties
 * ViewData/ViewBag;
 * TempData values are marked for deletion when they are read and they are removed when the request has been processed (ideal for redirection). You can preserve a value that would otherwise be deleted by using TempData.Keep method;
 * State (?);
