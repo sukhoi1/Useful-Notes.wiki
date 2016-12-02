@@ -15,3 +15,5 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 ### HTTP codes
 * 302 temporary redirection (MVC4 book p. 411), is more preferable over 301;
 * 301 permanent redirection;
+* 404 not found => MVC: HttpNotFound();
+* 401 unauthorized => MVC: HttpAnauthorizedResult();
