@@ -1,11 +1,11 @@
-## Open CMD in currect folder
+### Open CMD in currect folder
 
 Shift + Right Click => Open Command Window Here
 
-## Rename file into .gitattributes
+### Rename file into .gitattributes
 
 rename 1.gitignore .gitattributes
 
-## Registry
+### Registry
 
 regedit
