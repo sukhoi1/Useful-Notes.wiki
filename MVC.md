@@ -14,7 +14,7 @@
 * ViewModel;
 
 ## Temporary Data Properties
-* ViewData/ViewBag;
+* ViewData/ViewBag (key-value pair/dynamic properties);
 * TempData values are marked for deletion when they are read and they are removed when the request has been processed (ideal for redirection). You can preserve a value that would otherwise be deleted by using TempData.Keep method;
 * State (?);
 http://stackoverflow.com/questions/12676924/what-is-the-right-time-for-viewdata-viewbag-session-tempdata
