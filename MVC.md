@@ -24,4 +24,5 @@ http://stackoverflow.com/questions/12676924/what-is-the-right-time-for-viewdata-
 http://www.c-sharpcorner.com/blogs/difference-between-viewdata-viewbag-and-tempdata1
 
 ### MVC pipeline
+Understanding of the bright-color elements is enough.
 ![](https://s-media-cache-ak0.pinimg.com/originals/d9/ab/a8/d9aba804c78525eee0fd0a86be3d20b1.jpg)
