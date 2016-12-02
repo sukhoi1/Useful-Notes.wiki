@@ -17,8 +17,7 @@
 * Dependency Injection
 * DI Frameworks and IoC Containers are synonyms;
 http://stackoverflow.com/questions/6550700/inversion-of-control-vs-dependency-injection
-
-What's the difference between the Dependency Injection and Service Locator patterns?
+* Service Locator: What's the difference between the Dependency Injection and Service Locator patterns?
 http://stackoverflow.com/questions/1557781/whats-the-difference-between-the-dependency-injection-and-service-locator-patte
 
 
