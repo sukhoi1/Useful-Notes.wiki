@@ -22,3 +22,6 @@
 
 http://stackoverflow.com/questions/12676924/what-is-the-right-time-for-viewdata-viewbag-session-tempdata
 http://www.c-sharpcorner.com/blogs/difference-between-viewdata-viewbag-and-tempdata1
+
+### MVC pipeline
+![](https://s-media-cache-ak0.pinimg.com/originals/d9/ab/a8/d9aba804c78525eee0fd0a86be3d20b1.jpg)
