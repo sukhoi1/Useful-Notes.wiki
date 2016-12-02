@@ -10,7 +10,7 @@
 ## Using Tuple vs. Strong typization in views
 
 * ViewData/ViewBag;
-* TempData values are marked for deletion when they are read and they are removed when the request has been processed (ideal for redirection);
+* TempData values are marked for deletion when they are read and they are removed when the request has been processed (ideal for redirection). You can preserve a value that would otherwise by deleted by using TempData.Keep method;
 * Tuple (but there is parameter count limitation for Tuple not more than 5);
 * ViewModel;
 * State (?);
