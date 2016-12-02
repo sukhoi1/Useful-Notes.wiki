@@ -3,9 +3,10 @@
 * object: requestContext.HttpContext;
 
 ## Controllers
-* SyncController
-* AsyncController
-* IController
+* IController;
+* Controller;
+* "Sessionless" controller => [SessionState(SessionStateBehaviour.Disabled)];
+* AsyncController;
 
 
 
