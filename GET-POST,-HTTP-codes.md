@@ -11,3 +11,7 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 * File length
 * Url length
 * Get requests are addressable (bookmark);
+
+### HTTP codes
+* 302 temporary redirection (MVC4 book p. 411), is more preferable over 301;
+* 301 permanent redirection;
