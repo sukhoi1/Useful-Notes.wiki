@@ -17,6 +17,8 @@
        * Splitting classes into assemblies with correct structure;
        * Strategy;
 
+By the way: "single responsibility" principle contains multiple responsibilities (rules, implementation ways) and can not be applied to itself.
+
 D:
 * Dependency Inversion principle - "A class should depend upon Abstractions. Do not depend upon concretions";
 * IoC - "Framework calls Application. But not Application calls Framework" (weird, no example);
