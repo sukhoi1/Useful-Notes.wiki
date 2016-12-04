@@ -7,7 +7,15 @@
 * Polymorphyzm
 
 ## SOLID
-- [another source]
+* Single Responsibility:
+       * Responsibilities: reading data, parsing data, logging, network service, database data modification, etc.;
+       * Split a method with multiple responsibilities into smaller methods, but single responsibility;
+       * OOP Abstraction;
+       * Adapter;
+       * Decorator;
+       * Composite;
+       * Splitting classes into assemblies with correct structure;
+       * Strategy;
 
 D:
 * Dependency Inversion principle - "A class should depend upon Abstractions. Do not depend upon concretions";
