@@ -7,10 +7,7 @@
 * Polymorphyzm
 
 ## SOLID
-*
-*
-*
-*
+- [another source]
 
 D:
 * Dependency Inversion principle - "A class should depend upon Abstractions. Do not depend upon concretions";
@@ -36,7 +33,7 @@ Test driven development.
 * Isolation
 * Durability
 
-<img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg" width="300">
+<img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg" width="400">
 
 ## Informal, casual
 ### DRY, KISS
