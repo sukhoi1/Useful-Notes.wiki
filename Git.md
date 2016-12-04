@@ -44,4 +44,5 @@ http://nvie.com/posts/a-successful-git-branching-model/
 
 <img src="http://nvie.com/img/git-model@2x.png" width="400" />
 
-Useful Ref: https://git-scm.com/book/en/v2
+Detailed Git Reference: https://git-scm.com/book/en/v2
+<img src="https://git-scm.com/images/progit2.png" width="100" />
