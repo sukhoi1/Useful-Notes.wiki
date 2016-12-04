@@ -17,7 +17,7 @@
        * Splitting classes into assemblies with correct structure;
        * Strategy;
 
-By the way: "single responsibility" principle contains multiple responsibilities (subprinciples, rules, implementation ways) and can not be applied to itself. It is a guide or a cookbook, but it is not a mathematical definition.
+By the way: "single responsibility" principle contains multiple responsibilities (subprinciples, rules, implementation ways) and can not be applied to itself. It is a guide or a cookbook, but it is not a mathematical definition such as "normalization".
 
 D:
 * Dependency Inversion principle - "A class should depend upon Abstractions. Do not depend upon concretions";
