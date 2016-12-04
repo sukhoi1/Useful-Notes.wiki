@@ -1,34 +1,39 @@
-## How do I push amended commit to the remote git repo?
+## Git Flow
+
+
+
+## Specific
+### How do I push amended commit to the remote git repo?
 git push -f origin master
 
 http://stackoverflow.com/questions/253055/how-do-i-push-amended-commit-to-the-remote-git-repo
 
-## Move last commit to another branch
+### Move last commit to another branch
 
 * git reset --soft head~1
 * [stash]
 * [switch to the right branch]
 
-## Changing git commit message after push
+### Changing git commit message after push
 local: git commit --amend -m "New commit message"
 
 remote: git push --force origin <BRANCH-NAME>
 
-## Rebase key combination to submit
+### Rebase key combination to submit
 
 > Use :x or :wq
 
-## First commit modification
+### First commit modification
 
 > git rebase -i --root
 
-## Should I add the Visual Studio 2015 .vs folder to source control?
+### Should I add the Visual Studio 2015 .vs folder to source control?
 No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2015-vs-folder-to-source-control
 
-## Log 3 latest commits
+### Log 3 latest commits
 
 > git log -3
 
-## Rebase 3 latest commits
+### Rebase 3 latest commits
 
 > git rebase -i head~3
