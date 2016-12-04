@@ -2,7 +2,7 @@
 
 http://martinfowler.com/articles/richardsonMaturityModel.html
 
-<img ref="images/richardsonMaturityModel/overview.png" width="400"></img>
+<img src="images/richardsonMaturityModel/overview.png" width="400"></img>
 
 ### Crud primitive type MVC / Web.API
 
