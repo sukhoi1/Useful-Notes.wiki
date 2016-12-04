@@ -43,3 +43,5 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 http://nvie.com/posts/a-successful-git-branching-model/
 
 <img src="http://nvie.com/img/git-model@2x.png" width="400" />
+
+Useful Ref: https://git-scm.com/book/en/v2
