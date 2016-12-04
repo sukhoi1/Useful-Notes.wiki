@@ -34,6 +34,8 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 
 > git rebase -i head~3
 
+***
+
 ## Git Flow
  
  * A successful Git branching model
