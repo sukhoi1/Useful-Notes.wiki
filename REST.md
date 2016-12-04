@@ -1,4 +1,8 @@
-### REST definition
+### Richardson Maturity Model
+
+http://martinfowler.com/articles/richardsonMaturityModel.html
+
+<img href="images/richardsonMaturityModel/overview.png" width="400"></img>
 
 ### Crud primitive type MVC / Web.API
 
