@@ -1,3 +1,7 @@
+### REST (representational (state transfer))
+
+http://stackoverflow.com/a/3950863/1145224
+
 ### Richardson Maturity Model
 
 http://martinfowler.com/articles/richardsonMaturityModel.html
