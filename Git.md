@@ -1,11 +1,3 @@
-## Git Flow
- 
- * A successful Git branching model
-
-http://nvie.com/posts/a-successful-git-branching-model/
-
-<img src="http://nvie.com/img/git-model@2x.png" width="400" />
-
 ## Git Commands
 ### How do I push amended commit to the remote git repo?
 git push -f origin master
@@ -41,3 +33,11 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 ### Rebase 3 latest commits
 
 > git rebase -i head~3
+
+## Git Flow
+ 
+ * A successful Git branching model
+
+http://nvie.com/posts/a-successful-git-branching-model/
+
+<img src="http://nvie.com/img/git-model@2x.png" width="400" />
