@@ -36,7 +36,7 @@ Test driven development.
 * Isolation
 * Durability
 
-![ACID](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg)
+<img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg" width="300">
 
 ## Informal, casual
 ### DRY, KISS
