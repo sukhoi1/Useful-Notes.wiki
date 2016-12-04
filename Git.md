@@ -1,8 +1,12 @@
 ## Git Flow
+ 
+ * A successful Git branching model
 
+http://nvie.com/posts/a-successful-git-branching-model/
 
+<img src="http://nvie.com/img/git-model@2x.png" width="400" />
 
-## Specific
+## Git Commands
 ### How do I push amended commit to the remote git repo?
 git push -f origin master
 
