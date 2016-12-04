@@ -8,7 +8,7 @@
 
 ## SOLID
 * Single Responsibility:
-       * Responsibilities: reading data, parsing data, logging, network service, database data modification, etc.;
+       * Responsibilities: reading data, parsing data, logging, network service, database data modification, business layer logic, etc.;
        * Split a method with multiple responsibilities into smaller methods, but single responsibility;
        * OOP Abstraction;
        * Adapter;
