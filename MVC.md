@@ -9,8 +9,7 @@
 * AsyncController;
 
 ## Helper, Reusing Partial View
-
-//using System.Web.Mvc.Html;
+* using System.Web.Mvc.Html;
 
 http://stackoverflow.com/questions/2086365/asp-net-mvc-using-render-partial-from-within-an-html-helper
 
