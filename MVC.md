@@ -8,6 +8,12 @@
 * "Sessionless" controller => [SessionState(SessionStateBehaviour.Disabled)];
 * AsyncController;
 
+## Helper, Reusing Partial View
+
+//using System.Web.Mvc.Html;
+
+http://stackoverflow.com/questions/2086365/asp-net-mvc-using-render-partial-from-within-an-html-helper
+
 ## Using Tuple vs. Strong typization in views
 * Tuple (but there is parameter count limitation for Tuple not more than 5);
 * ViewModel;
