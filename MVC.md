@@ -11,6 +11,11 @@
 ## Helper, Reusing Partial View
 * using System.Web.Mvc.Html;
 
+       `public static MvcHtmlString AlphaHelper(this HtmlHelper helper)
+        {
+            return helper.Partial("~/Views/Demo/Alpha.cshtml", new { Alpha = "Alpha", Delta = "Delta" });
+        }`
+
 http://stackoverflow.com/questions/2086365/asp-net-mvc-using-render-partial-from-within-an-html-helper
 
 ## Using Tuple vs. Strong typization in views
