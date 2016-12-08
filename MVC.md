@@ -35,3 +35,6 @@ http://www.c-sharpcorner.com/blogs/difference-between-viewdata-viewbag-and-tempd
 * A Controller is created for every request by DefaultControllerFactory (create an empty constructor for a controller and put a break point in the constructor. It got hit every time there was a new request).
 * Understanding of the bright-color elements is enough.
 ![](https://s-media-cache-ak0.pinimg.com/originals/d9/ab/a8/d9aba804c78525eee0fd0a86be3d20b1.jpg)
+
+### Authentication Providers
+https://msdn.microsoft.com/en-us/library/eeyk640h.aspx
