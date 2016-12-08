@@ -37,4 +37,6 @@ http://www.c-sharpcorner.com/blogs/difference-between-viewdata-viewbag-and-tempd
 ![](https://s-media-cache-ak0.pinimg.com/originals/d9/ab/a8/d9aba804c78525eee0fd0a86be3d20b1.jpg)
 
 ### Authentication Providers
+* Windows Authentication Provider
+* Forms Authentication Provider
 https://msdn.microsoft.com/en-us/library/eeyk640h.aspx
