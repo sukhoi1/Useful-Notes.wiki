@@ -35,6 +35,7 @@ http://stackoverflow.com/questions/56860/what-is-the-liskov-substitution-princip
 http://web.archive.org/web/20151128004108/http://www.objectmentor.com/resources/articles/lsp.pdf
 
 ## Arrange-Act-Assert (AAA)
+Arrange Act Assert.
 Test driven development.
 
 ## ACID
@@ -45,7 +46,7 @@ Test driven development.
 
 <img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg" width="400">
 
-## Informal, casual
+## Other:
 * DRY;
 * KISS;
-* YAGNI is a principle of extreme programming (XP);
+* YAGNI
