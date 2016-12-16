@@ -46,4 +46,6 @@ Test driven development.
 <img src="https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAALMAAAAJDJkY2JiZDIyLWMwYzctNDlhYS1hYjc1LThhYTA5MmVhOTM1ZA.jpg" width="400">
 
 ## Informal, casual
-### DRY, KISS
+* DRY;
+* KISS;
+* YAGNI is a principle of extreme programming (XP);
