@@ -1,2 +1,0 @@
-* AJAX
-* GET vs. POST
