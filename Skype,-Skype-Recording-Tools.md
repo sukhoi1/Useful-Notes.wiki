@@ -1,6 +1,10 @@
-# MP3 Skype recorder
+### Skype 
+* /alertsoff
+* /alertson
+
+### MP3 Skype recorder
 Lightweight mp3 recorder
 http://voipcallrecording.com/
 
-# Camtasia Studio
+### Camtasia Studio
 Records skype audio and video conversation
