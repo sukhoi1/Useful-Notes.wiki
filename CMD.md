@@ -9,3 +9,6 @@ rename 1.gitignore .gitattributes
 ### Registry
 
 regedit
+
+
+> Windows+R => Run dialog; type inetmgr;
