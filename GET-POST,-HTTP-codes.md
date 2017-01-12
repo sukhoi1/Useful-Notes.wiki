@@ -11,7 +11,7 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 | Request parts | - | Has body |
 | Data is posted | URL | Request body |
 | Can be cached | Yes | - |
-| Data Volume | Since form data is in the URL and URL length is restricted ~2048 characters| No restrictions |
+| Data Volume | Since form data is in the URL. URL length is restricted ~2048 characters| No restrictions |
 
 
 ### HTTP codes
