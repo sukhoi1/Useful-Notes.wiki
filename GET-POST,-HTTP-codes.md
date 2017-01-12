@@ -31,7 +31,7 @@ Response:
 | 3. Data is posted | Form data is posted in **URL** | Request body |
 | 4. Data Volume | **URL** length is restricted ~2048 characters| No restrictions |
 | 5. Can be cached | Yes | - |
-| 6. 'Back' button | Will not resubmit if cached | Resubmitted |
+| 6. 'Back' button | Will not resubmit if cached (check) | Resubmitted (check) |
 
 
 ### Comparison of POST and PUT requests
