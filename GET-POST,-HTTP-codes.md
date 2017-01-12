@@ -4,7 +4,8 @@
 
 The most frequent use of a redirect is in action methods that process HTTP POST requests. If you just return HTML following the processing of a request, you run the risk that user will click the browser's reload button and resubmit the form a second time, causing unexpected and undesirable results.
 
-### Books
+### References:
+* [W3 ORG Methods Definition](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)
 * HTTP: The Definitive Guide (Definitive Guides)
 * High Performance Browser Networking: What every web developer should know about networking and web performance
 
@@ -32,7 +33,15 @@ Response:
 
 
 ### Comparison of POST and PUT requests
-...
+
+| | PUT | POST |
+| ------------- | ------------- | ------------- |
+| 1. Effect on server | Idempotent | - |
+| 2. Request parts | - | Has body |
+| 3. Data is posted | Form data is posted in URL | Request body |
+| 4. Can be cached | Yes | - |
+| 5. Data Volume | URL length is restricted ~2048 characters| No restrictions |
+| 6. 'Back' button | Will not resubmit if cached | Resubmitted |
 
 ### HTTP codes
 * 302 temporary redirection (MVC4 book p. 411), is more preferable over 301 => MVC: Redirect, RedirectToRoute, RedirectToAction;
