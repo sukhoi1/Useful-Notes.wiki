@@ -2,7 +2,7 @@
 1. Receive a POST request;
 2. Redirect to browser so that GET request is made for another request.
 
-The most frequent use of a redirect is in action methods that process HTTP POST requests. If you just return HTML following the processing of a request, you run the risk that user will click the browser's reload button and resubmit the form a second time, causing unexpected and undesirable results.
+The most frequent use of a redirect is in action methods that process HTTP POST requests. If you just return HTML following the processing of a request, **you run the risk that user will click the browser's reload button and resubmit the form a second time**, causing unexpected and undesirable results.
 
 ### References:
 * Not very constructive, but official documentation: [W3 ORG Methods Definition](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)
