@@ -8,7 +8,8 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 * High Performance Browser Networking: What every web developer should know about networking and web performance
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/51d8owXibnL._SX392_BO1,204,203,200_.jpg" width="100/>
-<img src="https://images-na.ssl-images-amazon.com/images/I/51-7aadGhUL._SX379_BO1,204,203,200_.jpg" width="100/>
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/51-7aadGhUL._SX379_BO1,204,203,200_.jpg" width="100"/>
 
 ### Http Request and Response
 
