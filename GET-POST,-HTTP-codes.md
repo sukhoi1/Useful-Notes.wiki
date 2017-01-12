@@ -5,7 +5,7 @@
 The most frequent use of a redirect is in action methods that process HTTP POST requests. If you just return HTML following the processing of a request, **you run the risk that user will click the browser's reload button and resubmit the form a second time**, causing unexpected and undesirable results.
 
 ### References:
-* Not simple to read, but official documentation (good for reference): [W3 ORG Methods Definition](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)
+* Not simple to read, but good for reference: [W3 ORG Methods Definition](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)
 * HTTP: The Definitive Guide (Definitive Guides)
 * High Performance Browser Networking: What every web developer should know about networking and web performance
 
