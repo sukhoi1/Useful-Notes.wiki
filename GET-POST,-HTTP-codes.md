@@ -6,11 +6,13 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 
 ### Comparison of GET and POST requests
 
-* Idempotent
-* Caching
-* File length
-* Url length
-* Get requests are addressable (bookmark);
+| | GET  | POST |
+| ------------- | ------------- | ------------- |
+| Request parts | - | Has body |
+| Data is posted | URL | Request body |
+| Can be cached | Yes | - |
+| Data Volume | Since form data is in the URL and URL length is restricted ~2048 characters| No restrictions |
+
 
 ### HTTP codes
 * 302 temporary redirection (MVC4 book p. 411), is more preferable over 301 => MVC: Redirect, RedirectToRoute, RedirectToAction;
