@@ -26,11 +26,11 @@ Response:
 
 | | GET  | POST |
 | ------------- | ------------- | ------------- |
-| 1. Has body | - | Yes |
-| 2. Effect on server | Idempotent (multiple requests result into same results) | - |
-| 3. Data is posted | Form data is posted in URL | Request body |
-| 4. Can be cached | Yes | - |
-| 5. Data Volume | URL length is restricted ~2048 characters| No restrictions |
+| 1. Has body | **No** | Yes |
+| 2. Effect on server | **Idempotent** (multiple requests result into same results) | - |
+| 3. Data is posted | Form data is posted in **URL** | Request body |
+| 4. Data Volume | **URL** length is restricted ~2048 characters| No restrictions |
+| 5. Can be cached | Yes | - |
 | 6. 'Back' button | Will not resubmit if cached | Resubmitted |
 
 
