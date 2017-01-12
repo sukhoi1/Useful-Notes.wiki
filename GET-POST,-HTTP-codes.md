@@ -7,9 +7,11 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 ### Http Request and Response
 
 Request:
+
 <img src="http://flylib.com/books/2/320/1/html/2/files/03fig02.gif" />
 
 Response:
+
 <img src="http://flylib.com/books/2/320/1/html/2/files/03fig03.gif" />
 
 ### Comparison of GET and POST requests
