@@ -39,7 +39,7 @@ Response:
 | | PUT | POST |
 | ------------- | ------------- | ------------- |
 | 1. Effect on server | Idempotent | - |
-| 2. Request parts | Body-zero length body | Has body |
+| 2. Request parts | Has body | Has body |
 
 ### HTTP codes
 * 302 temporary redirection (MVC4 book p. 411), is more preferable over 301 => MVC: Redirect, RedirectToRoute, RedirectToAction;
