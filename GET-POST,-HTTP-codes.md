@@ -10,9 +10,9 @@ The most frequent use of a redirect is in action methods that process HTTP POST 
 | ------------- | ------------- | ------------- |
 | 1. Effect on server | Idempotent (multiple requests result into same results) | - |
 | 2. Request parts | - | Has body |
-| 3. Data is posted | URL | Request body |
+| 3. Data is posted | Form data is posted in URL | Request body |
 | 4. Can be cached | Yes | - |
-| 5. Data Volume | Since form data is in the URL. URL length is restricted ~2048 characters| No restrictions |
+| 5. Data Volume | URL length is restricted ~2048 characters| No restrictions |
 | 6. 'Back' button | Will not resubmit if cached | Resubmitted |
 
 
