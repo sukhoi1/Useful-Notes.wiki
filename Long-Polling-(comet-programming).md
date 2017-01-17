@@ -1,7 +1,3 @@
-### Long Polling
-
-[Long polling](https://github.com/sukhoi1/Exam-70-486-web-app/wiki/Ch-1.6:-WebSocket#long-polling-comet-programming)
-
 ### Long-polling (comet programming)
 
 <img src="http://1.bp.blogspot.com/-i79ElUMQ5Kk/UgrSYN8bXEI/AAAAAAAAA_A/u7o6ss2qkNk/s1600/simplexhalfduplexfullduplex.JPG"/>
@@ -15,5 +11,3 @@ Implementing two-way communication:
 * long-polling ([comet programming](https://en.wikipedia.org/wiki/Comet_%28programming%29)): request/suspend/response;
      * [Example: HTTP Push from SQL Server — Comet SQL](https://www.codeproject.com/Articles/63568/HTTP-Push-from-SQL-Server-Comet-SQL)
 * duplex.
-
-***
