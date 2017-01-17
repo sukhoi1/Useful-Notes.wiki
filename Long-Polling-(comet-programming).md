@@ -2,6 +2,8 @@
 
 [Back to WebSockets](https://github.com/sukhoi1/Exam-70-486-web-app/wiki/Ch-1.6:-WebSocket)
 
+**Relates topics**: async/await, SyncController, AsyncController, Thread.
+
 ***
 
 <img src="http://1.bp.blogspot.com/-i79ElUMQ5Kk/UgrSYN8bXEI/AAAAAAAAA_A/u7o6ss2qkNk/s1600/simplexhalfduplexfullduplex.JPG"/>
