@@ -14,9 +14,9 @@ Ctrl + [click on method]
 * Chrome pin tab
 
 # Windows
-Shift + Right Mouse Click (open cmd in current folder)
-
-Shift + <- - back;
+* Shift + Right Mouse Click (open cmd in current folder)
+* Shift + <- - back;
+* **Copy path to the file:** Shift + Right Mouse Click > Copy As Path;
 
 #Chrome
 
