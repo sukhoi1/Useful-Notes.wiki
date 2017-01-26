@@ -42,7 +42,6 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 ### Remove Remote Branch:
 * git push origin --delete [specific_local_branch]
 * Switch to another branch;
-* Switch to another branch;
 * Delete [specific_local_branch] local branch;
 
 ***
