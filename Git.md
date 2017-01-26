@@ -34,6 +34,17 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 
 > git rebase -i head~3
 
+### Remove Remote Commit (Be Careful!):
+* Switch to the [specific_local_branch];
+* git reset HEAD^ --hard
+* git push --force
+
+### Remove Remote Branch:
+* git push origin --delete [specific_local_branch]
+* Switch to another branch;
+* Switch to another branch;
+* Delete [specific_local_branch] local branch;
+
 ***
 
 ## Git Flow
