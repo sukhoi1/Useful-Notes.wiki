@@ -1,3 +1,9 @@
+* mergeing vs cherry picking on git flow
+http://stackoverflow.com/questions/1241720/git-cherry-pick-vs-merge-workflow
+
+***
+
+
 ## Git Commands
 ### How do I push amended commit to the remote git repo?
 git push -f origin master
