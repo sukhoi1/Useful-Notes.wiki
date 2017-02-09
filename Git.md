@@ -1,4 +1,5 @@
-* mergeing vs cherry picking on git flow
+* merging vs cherry picking on git flow
+
 http://stackoverflow.com/questions/1241720/git-cherry-pick-vs-merge-workflow
 
 ***
