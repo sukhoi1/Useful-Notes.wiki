@@ -13,6 +13,9 @@ regedit
 
 > Windows+R => Run dialog; type inetmgr;
 
+cd [path]
+copy [filenameFrom.extension] [filenameTo.extension] [\y|replace if exists, optional]
+
 
 
 ### CMD scripts: *.cmd
