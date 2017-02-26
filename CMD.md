@@ -6,9 +6,10 @@ Shift + Right Click => Open Command Window Here
 
 rename 1.gitignore .gitattributes
 
-### Registry
+### Commands
 
-regedit
+* regedit - registry
+* resmon - preview which blocks a file from eleting;
 
 
 > Windows+R => Run dialog; type inetmgr;
