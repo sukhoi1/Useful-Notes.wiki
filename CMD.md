@@ -12,3 +12,7 @@ regedit
 
 
 > Windows+R => Run dialog; type inetmgr;
+
+
+
+### CMD scripts: *.cmd
