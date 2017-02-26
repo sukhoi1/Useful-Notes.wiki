@@ -1,0 +1,1 @@
+### Search tab - helper to find commits by text;
