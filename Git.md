@@ -8,6 +8,10 @@ Google: "git merge or cherry pick"
 
 ***
 
+## Cherry pick (several)
+
+git rebase --onto [destination] [source-start]
+[be careful then auto-pushes!]
 
 ## Git Commands
 ### How do I push amended commit to the remote git repo?
