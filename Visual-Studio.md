@@ -11,6 +11,10 @@ https://marketplace.visualstudio.com/items?itemName=billpratt.CloseTabsToRight
 https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.TabsStudio-documenttabsmanagerforVisualStudioIDE
 
 ***
+Paste XML or Json as classes, tool:
+http://stackoverflow.com/questions/4203540/generate-c-sharp-class-from-xml
+
+***
 ### Debugging
 * F5 - start debugging;
 * F10 - step over;
