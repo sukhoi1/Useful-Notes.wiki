@@ -7,7 +7,7 @@ https://joshvarty.wordpress.com/2016/04/18/edit-and-continue-part-1-introduction
 ### [Extension] Close tabs to the right Visual Studio extension
 https://marketplace.visualstudio.com/items?itemName=billpratt.CloseTabsToRight
 
-### [Extension: just like in IntelliJ IDEA] Multiline-tabs:
+### [Extension]: Multiline-tabs (just like in IntelliJ IDEA):
 https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.TabsStudio-documenttabsmanagerforVisualStudioIDE
 
 ***
