@@ -16,6 +16,13 @@ https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.TabsStudio-docu
 http://stackoverflow.com/questions/4203540/generate-c-sharp-class-from-xml
 
 ***
+### $ReturnValue 
+
+(Tools > Debugging > Use the legacy C# and VB expression evaluators [should be checked])
+
+http://stackoverflow.com/questions/34858415/returnvalue-in-watch-window-doesnt-work-in-vs2015
+
+***
 ### Debugging
 * F5 - start debugging;
 * F10 - step over;
