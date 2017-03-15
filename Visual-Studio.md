@@ -24,6 +24,8 @@ http://stackoverflow.com/questions/34858415/returnvalue-in-watch-window-doesnt-w
 
 ### $Exception
 
+Tracks exception result for catch(Exception) { ... } syntax.
+
 ***
 ### Debugging
 * F5 - start debugging;
