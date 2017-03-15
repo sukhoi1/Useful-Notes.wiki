@@ -22,6 +22,8 @@ http://stackoverflow.com/questions/4203540/generate-c-sharp-class-from-xml
 
 http://stackoverflow.com/questions/34858415/returnvalue-in-watch-window-doesnt-work-in-vs2015
 
+### $exception
+
 ***
 ### Debugging
 * F5 - start debugging;
