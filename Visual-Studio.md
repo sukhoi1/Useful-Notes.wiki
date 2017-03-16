@@ -1,7 +1,9 @@
 ### (?) Export List Of Objects to Excel (do not it manually)
 * http://www.filehelpers.net/
 * http://o.oz-code.com/LINQ_EAP
-* https://marketplace.visualstudio.com/items?itemName=OmarElabd.ObjectExporter
+* VS extension: https://marketplace.visualstudio.com/items?itemName=OmarElabd.ObjectExporter
+* Combine VS extension with: http://excelsemipro.com/2011/02/sorting-columns-left-to-right-in-excel/
+* Compare the data.
 
 ### How to auto select file in Solution Explorer from its open tab?
 "Track Active Item in Solution Explorer" (Tools->Options->Projects and Solutions->General) which will always select the active tab item in the solution explorer.
