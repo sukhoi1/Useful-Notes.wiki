@@ -1,3 +1,6 @@
+### (?) Export List Of Objects to Excel
+http://www.filehelpers.net/
+
 ### How to auto select file in Solution Explorer from its open tab?
 "Track Active Item in Solution Explorer" (Tools->Options->Projects and Solutions->General) which will always select the active tab item in the solution explorer.
 
