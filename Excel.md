@@ -7,3 +7,8 @@
 ### 4. Compare data using computation;
 
 ### 5. Write VBA stripts to automatically create abbreviations (or remove spaces);
+
+
+### 6. Sort by column header:
+
+http://excelsemipro.com/2011/02/sorting-columns-left-to-right-in-excel/
