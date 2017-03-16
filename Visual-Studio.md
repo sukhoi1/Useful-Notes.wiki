@@ -1,4 +1,4 @@
-### (?) Export List Of Objects to Excel
+### (?) Export List Of Objects to Excel (do not it manually)
 * http://www.filehelpers.net/
 * http://o.oz-code.com/LINQ_EAP
 * https://marketplace.visualstudio.com/items?itemName=OmarElabd.ObjectExporter
