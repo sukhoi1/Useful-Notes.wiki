@@ -16,4 +16,6 @@ http://excelsemipro.com/2011/02/sorting-columns-left-to-right-in-excel/
 
 
 ***
-Akin excel comparer: http://www.clear-lines.com/Akin.aspx
+### Akin excel comparer: 
+
+http://www.clear-lines.com/Akin.aspx
