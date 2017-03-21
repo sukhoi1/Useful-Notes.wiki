@@ -15,6 +15,9 @@ git rebase --onto [destination] [source-start]
 
 https://www.devroom.io/2010/06/10/cherry-picking-specific-commits-from-another-branch/
 
+* Cherry-pick range:
+https://www.tollmanz.com/git-cherry-pick-range/
+
 ## Git Commands
 ### How do I push amended commit to the remote git repo?
 git push -f origin master
