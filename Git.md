@@ -7,11 +7,13 @@ Google: "git merge or cherry pick"
 * https://dan.bravender.net/2011/10/20/Why_cherry-picking_should_not_be_part_of_a_normal_git_workflow.html
 
 ***
+### Git Rebase (Commit Swap)
+http://gitready.com/advanced/2009/03/20/reorder-commits-with-rebase.html
 
 ## Cherry pick (several)
 
 git rebase --onto [destination] [source-start]
-[be careful then auto-pushes!]
+[auto-commits then]
 
 https://www.devroom.io/2010/06/10/cherry-picking-specific-commits-from-another-branch/
 
