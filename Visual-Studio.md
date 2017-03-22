@@ -5,6 +5,9 @@
 * Combine VS extension with: http://excelsemipro.com/2011/02/sorting-columns-left-to-right-in-excel/
 * Compare the data.
 
+### Comments remover (to avoid unexpected wring uncomment issue):
+https://marketplace.visualstudio.com/items?itemName=MadsKristensen.CommentRemover
+
 ### How to auto select file in Solution Explorer from its open tab?
 "Track Active Item in Solution Explorer" (Tools->Options->Projects and Solutions->General) which will always select the active tab item in the solution explorer.
 
