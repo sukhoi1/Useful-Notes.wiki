@@ -30,7 +30,7 @@
 > 
 > \"solution\Project3\Project3.Tests\bin\Debug\Project3.Tests.dll\""
 > 
-> -filter:"+[SolutionName*]* -[*Tests]*"
+> -filter:"+[SolutionName*]* -[*****Tests]*****"
 > 
 > -target:"pathB\nunit3-console.exe"
 > 
