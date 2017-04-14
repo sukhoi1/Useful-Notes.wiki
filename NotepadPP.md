@@ -11,4 +11,6 @@ Language syntax highlight:
 * Formatting content as XML
 
 
-**Is a great tool in combination with Excel or SQL Server.**
+**Is a great tool in combination with Excel or SQL Server:**
+* For excel it enables editing of columns;
+* For SQL Server - writing complex queries;
