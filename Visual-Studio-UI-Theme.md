@@ -25,4 +25,4 @@ Notepad++:
 
 Skype Dark Theme:
 * https://userstyles.org/styles/117842/webskype-dark
-
+* OldNewExplorer: http://www.msfn.org/board/topic/170375-oldnewexplorer-118/
