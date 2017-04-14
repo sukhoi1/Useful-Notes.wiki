@@ -20,7 +20,8 @@
 | Filter | +[ProjectName*] -[*Tests]* |     |
 | Report Generator | Install-Package ReportGenerator | ".\packages\ReportGenerator.2.5.6\tools\ReportGenerator.exe" |
 
-The following command should be entered as a single line:
+**The following command should be entered as a single line:**
+
 "<pathA>\OpenCover.Console.exe"
 -targetargs:"\"<solution>\Project1\Project1.Tests\bin\Debug\Project1.Tests.dll\"
 \"<solution>\Project2\Project2.Tests\bin\Debug\Project2.Tests.dll\"
