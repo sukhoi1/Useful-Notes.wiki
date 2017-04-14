@@ -66,6 +66,9 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 * Switch to another branch;
 * Delete [specific_local_branch] local branch;
 
+### Archive Single Commit
+git archive -o archive_name.zip HEAD $(git diff --name-only HEAD^)
+
 ***
 
 ## Git Flow
