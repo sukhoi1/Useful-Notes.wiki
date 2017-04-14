@@ -22,17 +22,17 @@
 
 **The following command should be entered as a single line:**
 
-> "<pathA>\OpenCover.Console.exe"
+> "pathA\OpenCover.Console.exe"
 > 
-> -targetargs:"\"<solution>\Project1\Project1.Tests\bin\Debug\Project1.Tests.dll\"
+> -targetargs:"\"solution\Project1\Project1.Tests\bin\Debug\Project1.Tests.dll\"
 > 
-> \"<solution>\Project2\Project2.Tests\bin\Debug\Project2.Tests.dll\"
+> \"solution\Project2\Project2.Tests\bin\Debug\Project2.Tests.dll\"
 > 
-> \"<solution>\Project3\Project3.Tests\bin\Debug\Project3.Tests.dll\""
+> \"solution\Project3\Project3.Tests\bin\Debug\Project3.Tests.dll\""
 > 
 > -filter:"+[SolutionName*]* -[*Tests]*"
 > 
-> -target:"<pathB>\nunit3-console.exe"
+> -target:"pathB\nunit3-console.exe"
 > 
 > -output:"D:\Coverage\coverReport.xml"
 > 
@@ -40,7 +40,7 @@
 > 
 >  && 
 > 
-> "<pathC>\ReportGenerator.exe"
+> "pathC\ReportGenerator.exe"
 > 
 > -reports:"coverReport.xml"
 > 
