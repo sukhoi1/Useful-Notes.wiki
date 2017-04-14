@@ -1,6 +1,6 @@
 ### CMD OpenCover
 
-**CMD INPUT MUST BE WITHOUT SPACES:**
+**CMD input must be without spaces:**
 * " -register:[space]user" is wrong;
 * " -register:user" is correct;
 
