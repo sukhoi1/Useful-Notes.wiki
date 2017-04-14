@@ -13,6 +13,5 @@
 | OpenCover | Install-Package OpenCover | 600 |
 | NUnit     | Install-Package NUnit.Runners |   2 |
 | Output | c:\coverage\project.xml |     |
-| Filter | are neat      |     |
-| Output | are neat      |     |
-| ReportGenerator | are neat      |     |
+| Filter | +[ProjectName*] -[*Tests]* |     |
+| ReportGenerator | https://www.nuget.org/packages/ReportGenerator/ |     |
