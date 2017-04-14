@@ -1,6 +1,6 @@
 ### CMD OpenCover
 
-**CMD Path With Spaces Should Wrapped Into "":
+**CMD Path With Spaces Should Wrapped Into ""**:
 * For example: "C:\SOME PROJECT NAME\packages\OpenCover.4.6.519\tools\OpenCover.Console.exe"
 
 
