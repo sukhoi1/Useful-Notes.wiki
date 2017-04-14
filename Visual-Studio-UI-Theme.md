@@ -21,6 +21,7 @@ Windows File Explorer Dark:
 * OldNewExplorer: http://www.msfn.org/board/topic/170375-oldnewexplorer-118/
 
 Total Commander Dark:
+* http://i-amdroid.blogspot.com.by/2013/07/total-comander.html
 Notepad:
 Notepad++:
 
