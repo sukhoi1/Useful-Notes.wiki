@@ -11,5 +11,5 @@ https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 > For example, if you add 3 lines: A, B and C locally but on the other change there are only A and C, Kdiff3 will work out that A was added, then it says that B conflicts with C but adds C again anyway.
 
 **Merge Flow**
-Find the most recent common ancestor:
-`git merge-base branch2 branch3`
+
+Find the most recent common ancestor: `git merge-base branch2 branch3`
