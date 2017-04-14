@@ -21,5 +21,6 @@ http://docs.telerik.com/fiddler/Configure-Fiddler/Tasks/ConfigureDotNETApp
      * capturing all event (**on|off by pressing F12**);
      * Highlight requests (**ctrl+1, ctrl+2, ..., ctrl+6**);
      * **Important:** Using K3Diff from fiddler to compare requests;
+     * Export requests/responses as *.saz;
 
 Known issues: fiddler may contain extra characters in requests/responses, this happens because requests is too large and it is split into sequential chunks of data (these connection characters are displayed in fiddler);
