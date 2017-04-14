@@ -18,6 +18,7 @@ Windows 10’s File Explorer Dark:
 Windows File Explorer Dark:
 * https://www.youtube.com/watch?v=7GgIjEDYe6g
 * UltraUXThemePatcher;
+* OldNewExplorer: http://www.msfn.org/board/topic/170375-oldnewexplorer-118/
 
 Total Commander Dark:
 Notepad:
@@ -25,4 +26,3 @@ Notepad++:
 
 Skype Dark Theme:
 * https://userstyles.org/styles/117842/webskype-dark
-* OldNewExplorer: http://www.msfn.org/board/topic/170375-oldnewexplorer-118/
