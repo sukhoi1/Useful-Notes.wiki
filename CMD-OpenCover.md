@@ -10,8 +10,9 @@
 
 | Parameter | Source | Default Path |
 | --------- |:-------------:| -----:|
-| OpenCover | Install-Package OpenCover | 600 |
-| NUnit     | Install-Package NUnit.Runners |   2 |
+| OpenCover | Install-Package OpenCover | |
+| NUnit     | Install-Package NUnit.Runners |  |
 | Output | c:\coverage\project.xml |     |
 | Filter | +[ProjectName*] -[*Tests]* |     |
-| ReportGenerator | Install-Package OpenCover |     |
+| ReportGenerator | Install-Package ReportGenerator |     |
+
