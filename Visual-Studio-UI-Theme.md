@@ -21,7 +21,9 @@ Windows File Explorer Dark:
 * OldNewExplorer: http://www.msfn.org/board/topic/170375-oldnewexplorer-118/
 
 Total Commander Dark:
-* http://i-amdroid.blogspot.com.by/2013/07/total-comander.html
+* Configuration > Options > Color;
+* Manual: http://i-amdroid.blogspot.com.by/2013/07/total-comander.html
+![](http://1.bp.blogspot.com/-PcXZTf9R1A4/UerJJJm-ljI/AAAAAAAAJeQ/hmETlrAx3ps/s1600/tc-colos.png)
 Notepad:
 Notepad++:
 
