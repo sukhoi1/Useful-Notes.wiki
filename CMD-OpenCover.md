@@ -5,3 +5,5 @@
 * " -register:user" is correct;
 
 **Useful:** TeamCity logs OpenCover cmd command;
+
+### OpenCover parameters:
