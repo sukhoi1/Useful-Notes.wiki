@@ -19,7 +19,7 @@ http://docs.telerik.com/fiddler/Configure-Fiddler/Tasks/ConfigureDotNETApp
      * raw mode (can scroll the whole line, but still inconvenient => better to copy to notepad which new lines break turned on);
      * breakpoints;
      * capturing all event (**on|off by pressing F12**);
-     * Highlight requests (ctrl+1, ctrl+2, ..., ctrl+6);
+     * Highlight requests (**ctrl+1, ctrl+2, ..., ctrl+6**);
      * **Important:** Using K3Diff from fiddler to compare requests;
 
 Known issues: fiddler may contain extra characters in requests/responses, this happens because requests is too large and it is split into sequential chunks of data (these connection characters are displayed in fiddler);
