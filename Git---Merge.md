@@ -12,4 +12,5 @@ https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 
 **Merge Flow**
 
-Find the most recent common ancestor: `git merge-base branch2 branch3`
+Find the most recent common ancestor: `git merge-base <branch1> <branch2>`
+Find branches the commit is on: `git branch --contains <commit>`
