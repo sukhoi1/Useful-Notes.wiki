@@ -20,4 +20,4 @@ http://docs.telerik.com/fiddler/Configure-Fiddler/Tasks/ConfigureDotNETApp
      * breakpoints;
      * capturing all event (on|off);
      * Highlight requests (ctrl+1, ctrl+2, ..., ctrl+6);
-     * Important! Using K3Diff from fiddler to compare requests;
+     * **Important:** Using K3Diff from fiddler to compare requests;
