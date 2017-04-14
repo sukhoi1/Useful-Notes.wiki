@@ -28,10 +28,7 @@ Total Commander Dark:
 Notepad:
 
 Notepad++ Dark:
-* **Source**: https://github.com/Nidre/VS2015-Dark-Atom/
-* Go to Atom -> Preferences...
-* Then select the Themes tab
-* Enter Visual-Studio-2015-Dark-Theme in the search box
+* **Source**: https://github.com/Nidre/VS2015-Dark-Npp
 
 Skype Dark Theme:
 * https://userstyles.org/styles/117842/webskype-dark
