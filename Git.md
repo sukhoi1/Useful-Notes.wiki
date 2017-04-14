@@ -66,6 +66,10 @@ No: http://stackoverflow.com/questions/31878901/should-i-add-the-visual-studio-2
 * Switch to another branch;
 * Delete [specific_local_branch] local branch;
 
+### Cherry Pick
+git cherry-pick ebe6942..905e279 - The confusion with this form of the cherry pick merge is that the first hash listed in the range is not included in the commit. But it is convenient when merge commit should be skipped (to not search the first commit after merge, which is complicated to do manually)
+git cherry-pick ebe6942^..905e279 - This syntax will include the first commit object. 
+
 ### Archive Single Commit
 git archive -o archive_name.zip HEAD $(git diff --name-only HEAD^)
 
