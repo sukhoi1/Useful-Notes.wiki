@@ -19,3 +19,6 @@ https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 * Trivial merge: no conflicts;
 * Normal (exclude: proj, resx and designer files) file conflicts;
 * The rest (sometimes is simpler to copy or recreate).
+
+### Merge Flow Vs. Cherry Pick Flow
+A table should of pros and cons be here.
