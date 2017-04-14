@@ -11,7 +11,7 @@
 | Parameter | Source | Default Path |
 | --------- |:-------------:| -----:|
 | OpenCover | Install-Package OpenCover | |
-| NUnit     | Install-Package NUnit.Runners |  |
+| NUnit     | Install-Package NUnit.Runners | ".\packages\NUnit.ConsoleRunner.3.6.1\tools\nunit3-console.exe"  |
 | Output | c:\coverage\project.xml |     |
 | Filter | +[ProjectName*] -[*Tests]* |     |
 | ReportGenerator | Install-Package ReportGenerator |     |
