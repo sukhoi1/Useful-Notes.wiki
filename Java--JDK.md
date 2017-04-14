@@ -8,9 +8,9 @@
 
 Control Panel\System and Security\System > Advanced system settings > Environment variables
 
-* JAVA_HOME
-* C:\Program Files\Java\jdk1.8.0_121
-* Path
-* %JAVA_HOME%\bin
+| Var | Value |
+| ------------- | ------------- |
+| JAVA_HOME | C:\Program Files\Java\jdk1.8.0_121 |
+| Path | %JAVA_HOME%\bin |
 
 > java -version
