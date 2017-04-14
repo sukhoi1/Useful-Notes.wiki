@@ -1,5 +1,9 @@
 ### CMD OpenCover
 
+**CMD Path With Spaces Should Wrapped Into "":
+* For example: "C:\SOME PROJECT NAME\packages\OpenCover.4.6.519\tools\OpenCover.Console.exe"
+
+
 **CMD input must be without spaces:**
 * " -register:[space]user" is wrong;
 * " -register:user" is correct;
