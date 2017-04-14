@@ -1,5 +1,5 @@
 ### All Tools Comparison:
-
+https://www.slant.co/topics/685/~best-merge-applications-for-git
 https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 
 ### K3diff
