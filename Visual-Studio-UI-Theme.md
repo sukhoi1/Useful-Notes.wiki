@@ -1,2 +1,2 @@
 * White vs. dark;
-* https://studiostyl.es/
+     * Other themes: https://studiostyl.es/
