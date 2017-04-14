@@ -15,4 +15,5 @@ Control Panel\System and Security\System > Advanced system settings > Environmen
 | JAVA_HOME | C:\Program Files\Java\jdk1.8.0_121 |
 | Path | %JAVA_HOME%\bin |
 
+### Check Result
 > java -version
