@@ -14,3 +14,8 @@ https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 * Merge projects that do not have dependencies first (?);
 * Find the most recent common ancestor: `git merge-base <branch1> <branch2>`
 * Find branches the commit is on: `git branch --contains <commit>`
+
+**Merge Flow For WinForms Application**
+* Trivial merge: no conflicts;
+* Normal (exclude: proj, resx and designer files) file conflicts;
+* The rest.
