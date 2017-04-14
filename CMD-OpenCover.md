@@ -10,7 +10,7 @@
 
 | Parameter | Source | Default Path |
 | --------- |:-------------:| ----- |
-| Open Cover | Install-Package OpenCover | |
+| Open Cover | Install-Package OpenCover | ".\packages\OpenCover.4.6.519\tools\OpenCover.Console.exe" |
 | NUnit     | Install-Package NUnit.Runners | ".\packages\NUnit.ConsoleRunner.3.6.1\tools\nunit3-console.exe"  |
 | Output | - | c:\coverage\project.xml |
 | Filter | +[ProjectName*] -[*Tests]* |     |
