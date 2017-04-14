@@ -14,4 +14,4 @@
 | NUnit     | Install-Package NUnit.Runners |   2 |
 | Output | c:\coverage\project.xml |     |
 | Filter | +[ProjectName*] -[*Tests]* |     |
-| ReportGenerator | https://www.nuget.org/packages/ReportGenerator/ |     |
+| ReportGenerator | Install-Package OpenCover |     |
