@@ -2,6 +2,7 @@
 http://superuser.com/questions/900590/how-to-filter-commits-by-author-in-sourcetree
 
 Commands:
+* commit <- tmp changes;
 * discard;
 * branch - to delete a branch;
 * local tag (to mark range of commits to clone and join into one, or to cherry pick);
