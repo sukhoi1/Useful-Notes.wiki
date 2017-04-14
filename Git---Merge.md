@@ -12,4 +12,4 @@ https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 
 **Merge vs. Copying The Changed Files**
 
-Sometimes it is faster to copy updated files rather than to merge.
+Sometimes (when lot of merge conflicts appear not in your code) it is faster to copy updated files rather than to merge.
