@@ -1,0 +1,2 @@
+### K3diff
+* Issue: sometimes does not see that a set of lines were added and compared the result line by line (in that case it is simpler to compare files in total commander diff tool - any other approach except total commander?);
