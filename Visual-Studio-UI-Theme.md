@@ -24,5 +24,5 @@ Notepad:
 Notepad++:
 
 Skype Dark Theme:
-https://userstyles.org/styles/117842/webskype-dark
+* https://userstyles.org/styles/117842/webskype-dark
 
