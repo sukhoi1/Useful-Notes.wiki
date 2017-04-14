@@ -18,4 +18,4 @@ https://www.slant.co/versus/4399/4402/~kdiff3_vs_winmerge
 **Merge Flow For WinForms Application**
 * Trivial merge: no conflicts;
 * Normal (exclude: proj, resx and designer files) file conflicts;
-* The rest (cometimes is simpler to copy or recreate).
+* The rest (sometimes is simpler to copy or recreate).
