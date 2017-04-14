@@ -2,6 +2,8 @@
 
 Sequence of key-press events recording;
 
+Search and replace;
+
 Split window into two parts for editing and comparing requests (remove invalid xml-nodes);
 
 Language syntax highlight:
