@@ -15,4 +15,11 @@ Windows Dark Theme:
 Windows 10’s File Explorer Dark:
 * https://www.techlila.com/dark-themes/
 
+Windows File Explorer Dark:
+* https://www.youtube.com/watch?v=7GgIjEDYe6g
+* UltraUXThemePatcher;
+
 Total Commander Dark:
+Notepad:
+Notepad++:
+
