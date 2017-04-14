@@ -17,3 +17,5 @@ http://docs.telerik.com/fiddler/Configure-Fiddler/Tasks/ConfigureDotNETApp
      * replay request button;
      * xml mode (does not show the whole line, but has tree structure);
      * raw mode (can scroll the whole line, but still inconvenient => better to copy to notepad which new lines break turned on);
+     * breakpoints;
+     * capturing all event (on|off);
