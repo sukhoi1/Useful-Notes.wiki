@@ -30,9 +30,7 @@
 > -target:"<pathB>\nunit3-console.exe"
 > -output:"D:\Coverage\coverReport.xml"
 > -skipautoprops -register:user
-
 >  && 
-
 > "<pathC>\ReportGenerator.exe"
 > -reports:"coverReport.xml"
 > -targetdir:"D:\Coverage\"
