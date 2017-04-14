@@ -29,6 +29,7 @@ Notepad:
 
 Notepad++ Dark:
 * **Source**: https://github.com/Nidre/VS2015-Dark-Npp
+* Settings > Style Configurator > Select Theme;
 
 Skype Dark Theme:
 * https://userstyles.org/styles/117842/webskype-dark
