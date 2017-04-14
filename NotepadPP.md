@@ -9,3 +9,6 @@ Split window into two parts for editing and comparing requests (remove invalid x
 Language syntax highlight:
 * Formatting content as JSON
 * Formatting content as XML
+
+
+**Is a great tool in combination with Excel or SQL Server.**
