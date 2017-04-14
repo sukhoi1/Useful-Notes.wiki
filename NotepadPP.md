@@ -1,3 +1,2 @@
-# Formatting content as JSON
-
-# Formatting content as XML
+### Formatting content as JSON
+### Formatting content as XML
