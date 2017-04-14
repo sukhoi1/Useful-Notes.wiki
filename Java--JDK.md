@@ -1,1 +1,3 @@
 ### JDK Installation
+
+> java -version
