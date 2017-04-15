@@ -1,7 +1,7 @@
 ### multiple Tabs (similar to IntelliJ IDEA)
 * Answer: http://stackoverflow.com/questions/37121040/multiple-rows-of-document-or-file-tabs-in-visual-studio-ide
 * Option 1: http://dailydotnettips.com/2016/01/21/persevering-and-separating-the-pinned-tabs-in-visual-studio/
-* option 2: https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.TabsStudio-documenttabsmanagerforVisualStudioIDE
+* Option 2: https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.TabsStudio-documenttabsmanagerforVisualStudioIDE
 
 ### (?) Export List Of Objects to Excel (do not it manually)
 * http://www.filehelpers.net/
