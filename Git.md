@@ -7,6 +7,12 @@ Google: "git merge or cherry pick"
 * https://dan.bravender.net/2011/10/20/Why_cherry-picking_should_not_be_part_of_a_normal_git_workflow.html
 
 ***
+### (2017) Git Reflog 
+* Git reflog if Detached Head Commits Were Lost; 
+* Take A Commit Id; 
+* Create A Branch For that commit;
+
+
 ### Git Rebase (Commit Swap)
 http://gitready.com/advanced/2009/03/20/reorder-commits-with-rebase.html
 
