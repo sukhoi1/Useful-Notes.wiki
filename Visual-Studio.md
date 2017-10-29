@@ -67,3 +67,9 @@ Attaches to the predefined process for debugging.
 https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part-1/
 https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part-2/
 http://www.dofactory.com/reference/visual-studio-shortcuts
+
+* F1 - MSDN documentation;
+* Ctrl + F / Ctrl + Shift + F - Find;
+* Ctrl + H / Ctrl + Shift + H - Replace;
+* Ctrl + G - Go to the line;
+* Shift + F12 - Find all references.
