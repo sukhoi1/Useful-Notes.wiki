@@ -59,5 +59,5 @@ Tracks exception result for catch(Exception) { ... } syntax.
 Attaches to the predefined process for debugging.
 
 ***
-
+### Verify if assembly is taken from GAC
 ![](https://i.stack.imgur.com/e1Ubw.png)
