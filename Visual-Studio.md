@@ -76,6 +76,7 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 
 ### Debugging Breakpoints
 * F9 - Set or remove a breakpoint;
+* CTRL + F9 - Disable breakpoints;
 
 ### Watch
 * Ctrl + Alt + Q - Add quick watch;
