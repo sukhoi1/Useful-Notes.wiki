@@ -87,8 +87,8 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 * CTRL + ALT + I - Display Interpretation window;
 * CTRL + ALT + C - Display Call Stack window;
 * CTRL + ALT + E - Display Exceptions window;
-* > CTRL + ALT + H - Display Threads window;
-* > CTRL + ALT + U - Display Module window;
+    * CTRL + ALT + H - Display Threads window;
+    * CTRL + ALT + U - Display Module window;
 
 ### Search
 * Ctrl + F / Ctrl + Shift + F - Find;
