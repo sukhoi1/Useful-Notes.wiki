@@ -68,10 +68,12 @@ https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part
 https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part-2/
 http://www.dofactory.com/reference/visual-studio-shortcuts
 
-### Debugging
+### Debugging Cursor
 * F1 - MSDN documentation;
 * F5 - Start debugging;
 * F10 / F11 / Shift + F11 - Debug step over / step in / step out;
+
+### Debugging Breakpoints
 * F9 - Set or remove a breakpoint;
 
 ### Search
