@@ -84,7 +84,7 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 ### VS Windows
 * CTRL + ALT + B - Display Breakpoints window
 * CTRL + ALT + C - Display Call Stack window;
-* CTRL + ALT + C - Display Exceptions window;
+* CTRL + ALT + E - Display Exceptions window;
 
 ### Search
 * Ctrl + F / Ctrl + Shift + F - Find;
