@@ -61,3 +61,7 @@ Attaches to the predefined process for debugging.
 ***
 ### Verify if assembly is taken from GAC
 ![](https://i.stack.imgur.com/e1Ubw.png)
+
+***
+### Hot-Keys
+https://www.codeproject.com/Articles/1010022/Must-Know-Visual-Studio-Keyboard-Shortcuts-Part
