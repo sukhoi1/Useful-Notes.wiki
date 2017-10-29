@@ -85,10 +85,13 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 
 ### VS Windows
 * CTRL + ALT + I - Display Interpretation window;
-* CTRL + ALT + C - Display Call Stack window;
 * CTRL + ALT + E - Display Exceptions window;
     * CTRL + ALT + H - Display Threads window;
     * CTRL + ALT + U - Display Module window;
+
+> Call Hierarchy is available at design time, unlike the call stack that is displayed by the debugger.
+* CTRL + K, CTRL + T - Display Call Hierarchy window;
+* CTRL + ALT + C - Display Call Stack window;
 
 ### Search
 * Ctrl + F / Ctrl + Shift + F - Find;
