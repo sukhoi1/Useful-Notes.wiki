@@ -64,4 +64,5 @@ Attaches to the predefined process for debugging.
 
 ***
 ### Hot-Keys
+https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part-1/
 https://www.codeproject.com/Articles/1010022/Must-Know-Visual-Studio-Keyboard-Shortcuts-Part
