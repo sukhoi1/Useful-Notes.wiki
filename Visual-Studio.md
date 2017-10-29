@@ -57,3 +57,7 @@ Tracks exception result for catch(Exception) { ... } syntax.
 
 ### [Extension] Smart Debugger
 Attaches to the predefined process for debugging.
+
+***
+
+![](https://www.google.by/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwj9iIO6-JXXAhXDJJoKHdxNABsQjRwIBw&url=https%3A%2F%2Fstackoverflow.com%2Fquestions%2F8139854%2Fvisual-studio-2010-professional-how-to-access-modules-window&psig=AOvVaw39zIzoE-WGFRAGI7klTSOv&ust=1509370237536380)
