@@ -67,6 +67,7 @@ Attaches to the predefined process for debugging.
 https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part-1/
 https://automatetheplanet.com/19-must-know-visual-studio-keyboard-shortcuts-part-2/
 http://www.dofactory.com/reference/visual-studio-shortcuts
+https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 
 ### Debugging Cursor
 * F1 - MSDN documentation;
