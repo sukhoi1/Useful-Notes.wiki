@@ -75,17 +75,20 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 * F10 / F11 / Shift + F11 - Debug step over / step in / step out;
 
 ### Debugging Breakpoints
+* CTRL + ALT + B - Display Breakpoints window
 * F9 / CTRL + F9 / CTRL + Shift + F9 - Set or remove a breakpoint / Disable breakpoint / Clear All Break Points;
-*  - ;
 
 ### Watch
 * Ctrl + Alt + Q - Add quick watch;
+* CTRL + ALT + V, A / L - Display Auto / Local variables window;
+* CTRL + ALT + W, 1 to 4  - Display Watch window;
 
 ### VS Windows
-* CTRL + ALT + B - Display Breakpoints window
+* CTRL + ALT + I - Display Interpretation window;
 * CTRL + ALT + C - Display Call Stack window;
 * CTRL + ALT + E - Display Exceptions window;
-* CTRL + ALT + I - Display Interpretation window;
+* > CTRL + ALT + H - Display Threads window;
+* > CTRL + ALT + U - Display Module window;
 
 ### Search
 * Ctrl + F / Ctrl + Shift + F - Find;
