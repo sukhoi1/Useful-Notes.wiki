@@ -72,6 +72,7 @@ http://www.dofactory.com/reference/visual-studio-shortcuts
 * F1 - MSDN documentation;
 * F5 - Start debugging;
 * F10 / F11 / Shift + F11 - Debug step over / step in / step out;
+* F9 - Set or remove a breakpoint;
 
 ### Search
 * Ctrl + F / Ctrl + Shift + F - Find;
