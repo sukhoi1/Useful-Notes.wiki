@@ -74,6 +74,7 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 * F5 / Shift + F5 - Start debugging / complete debugging;
 * F10 / F11 / Shift + F11 - Debug step over / step in / step out;
 * F12 / Ctrl + F12 - Go to definition / Go to implementation;
+* Ctrl + Shift + B - Build your project.
 
 ### Debugging Breakpoints
 * CTRL + ALT + B - Display Breakpoints window
@@ -99,3 +100,8 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 * Ctrl + H / Ctrl + Shift + H - Replace;
 * Ctrl + G - Go to the line;
 * Shift + F12 - Find all references.
+
+### Editor
+* Ctrl + K, Ctrl + C / Ctrl + K, Ctrl + U - Uncomments / Comments the selected lines;
+* Ctrl + Shift + S - Saves all files and projects;
+
