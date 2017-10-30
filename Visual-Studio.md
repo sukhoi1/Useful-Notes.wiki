@@ -73,6 +73,7 @@ https://msdn.microsoft.com/en-us/library/aa239052(v=vs.60).aspx
 * F1 - MSDN documentation;
 * F5 / Shift + F5 - Start debugging / complete debugging;
 * F10 / F11 / Shift + F11 - Debug step over / step in / step out;
+* F12 / Ctrl + F12 - Go to definition / Go to implementation;
 
 ### Debugging Breakpoints
 * CTRL + ALT + B - Display Breakpoints window
