@@ -92,3 +92,7 @@ http://nvie.com/posts/a-successful-git-branching-model/
 
 Detailed Git Reference: https://git-scm.com/book/en/v2
 <img src="https://git-scm.com/images/progit2.png" width="100" />
+
+### Find branch by prt of the name
+
+git branch --all | grep <some part>
