@@ -24,3 +24,9 @@ http://docs.telerik.com/fiddler/Configure-Fiddler/Tasks/ConfigureDotNETApp
      * Export requests/responses as *.saz;
 
 Known issues: fiddler may contain extra characters in requests/responses, this happens because requests is too large and it is split into sequential chunks of data (these connection characters are displayed in fiddler);
+
+
+***
+
+### FIDDLER ENABLE REQUEST AUTHENTICATION
+https://stackoverflow.com/a/16350063
