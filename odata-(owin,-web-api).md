@@ -15,6 +15,6 @@ https://stackoverflow.com/questions/26676879/webapi-and-odatacontroller-return-4
 
 
 ### Popular Errors
-* URL is case sensitive;
+* odata URL is case sensitive;
 * 406 Not Acceptable errors;
 * combine Web API controller routes + oData routes;
