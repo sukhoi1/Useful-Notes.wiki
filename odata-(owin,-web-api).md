@@ -5,6 +5,9 @@
 * OWIN
 * api/$metadata - to read
 
+### Swagger + oData
+* Install-Package Swashbuckle.OData
+
 ### OData Test Cases
 * api/Entity
 * api/Entity/guid
