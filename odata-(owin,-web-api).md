@@ -16,7 +16,7 @@
 * api/Entity?$select=Field
 
 https://stackoverflow.com/questions/26676879/webapi-and-odatacontroller-return-406-not-acceptable
-
+http://www.software-architects.com/devblog/2014/09/12/10-OData-FAQs
 
 ### Popular Errors
 * odata URL is case sensitive;
