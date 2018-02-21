@@ -3,6 +3,7 @@
 
 ### Side effects
 * OWIN
+* api/$metadata - to read
 
 ### OData Test Cases
 * api/Entity
