@@ -1,6 +1,7 @@
 * odata v3 : System.Web.Http.OData
 * odata v4 : System.Web.OData
 
+### Side effects
 * OWIN
 
 ### OData Test Cases
