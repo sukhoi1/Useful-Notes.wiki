@@ -1,0 +1,13 @@
+* odata v3 : System.Web.Http.OData
+* odata v4 : System.Web.OData
+
+* OWIN
+
+### OData Test Cases
+* api/Entity
+* api/Entity/guid
+* api/Entity?$filter=Id%20eq%20guid
+* api/Entity?$filter=contains(Field,%27text%27)
+* api/Entity?$select=Field
+
+https://stackoverflow.com/questions/26676879/webapi-and-odatacontroller-return-406-not-acceptable
