@@ -12,3 +12,7 @@
 * api/Entity?$select=Field
 
 https://stackoverflow.com/questions/26676879/webapi-and-odatacontroller-return-406-not-acceptable
+
+
+### Popular Errors
+* 406 Not Acceptable errors
