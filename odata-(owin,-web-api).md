@@ -1,3 +1,6 @@
+### odata samples:
+https://github.com/OData/ODataSamples/tree/master/WebApi
+
 * odata v3 : System.Web.Http.OData
 * odata v4 : System.Web.OData
 
