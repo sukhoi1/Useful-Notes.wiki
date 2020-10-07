@@ -11,4 +11,4 @@ Examples:
 Video Force With Lease:
 * https://www.youtube.com/watch?v=BkKBWgPXMwE
 
-
+`git pull | git push origin --force-with-lease`
